@@ -1,4 +1,4 @@
-<h1 align="center">Hello, I'm Dr Mohammed ð©ºâ¨ï¸</h1>
+<h1 align="center">Hello, I'm Dr Mohammed :stethoscope::keyboard:</h1>
 
 <p align="center"><i>On call for patients, and for programming.</i></p>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/morpheus-header.png" alt="Morpheus â doctor & builder, crafting with code" width="100%" />
+  <img src="assets/morpheus-header.png" alt="Morpheus &mdash; doctor & builder, crafting with code" width="100%" />
 </p>
 
 ```text

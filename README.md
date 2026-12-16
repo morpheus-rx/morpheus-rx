@@ -1,4 +1,4 @@
-<h1 align="center">Hello, I'm Dr Mohammed 🩺⌨️</h1>
+<h1 align="center">Hello, I'm Dr Mohammed ð©ºâ¨ï¸</h1>
 
 <p align="center"><i>On call for patients, and for programming.</i></p>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/morpheus-header.png" alt="Morpheus — doctor & builder, crafting with code" width="100%" />
+  <img src="assets/morpheus-header.png" alt="Morpheus â doctor & builder, crafting with code" width="100%" />
 </p>
 
 ```text
@@ -20,16 +20,23 @@ $ git log --oneline --projects
 ```
 
 <p align="center">
+  <img src="assets/currently.png" alt="Currently" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/divider-pixel.png" alt="" width="100%" />
+</p>
+
+<p align="center">
   <img src="assets/toolbox-grid.png" alt="Toolbox" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=morpheus-rx&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5bcdeb&icon_color=5bcdeb&text_color=c9d1d9" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=morpheus-rx&layout=compact&hide_border=true&bg_color=0d1117&title_color=5bcdeb&text_color=c9d1d9" height="165" alt="Most used languages" />
+  <img src="assets/divider-pixel.png" alt="" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=morpheus-rx&hide_border=true&background=0d1117&ring=5bcdeb&fire=5bcdeb&currStreakLabel=5bcdeb&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
+  <img src="assets/vitals.png" alt="Vitals" width="100%" />
 </p>
 
 <p align="center">

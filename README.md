@@ -32,10 +32,6 @@ $ git log --oneline --projects
   <img src="https://streak-stats.demolab.com?user=morpheus-rx&hide_border=true&background=0d1117&ring=5bcdeb&fire=5bcdeb&currStreakLabel=5bcdeb&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/5bcdeb/morpheus-rx" alt="Contributions, last 12 months" width="100%" />
-</p>
-
 ---
 
 <p align="center"><sub>Made with love by Dr Mohammed</sub></p>

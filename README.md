@@ -8,50 +8,32 @@
   <img src="https://img.shields.io/badge/Status-learning%20in%20public-EE8683?style=for-the-badge&labelColor=0b1220" />
 </p>
 
----
-
-### 🏛️ About me
-
-```js
-const drMohammed = {
-  role:     ["Doctor", "Self-taught developer"],
-  naming:   "Greek myths and medical terms",
-  building: ["Apollo", "Lyra", "Morpheus", "Pantheon"],
-  learning: ["JavaScript", "Python", "web scraping", "APIs and databases"],
-  principle: "Original design. Never a copy.",
-  signature: "Made with love",
-};
-```
-
-### 🔱 Projects
-
-| | Project | What it is |
-|---|---|---|
-| 🏥 | **[Apollo](https://apolloprep.app)** | A USMLE question-bank site, in navy and gold. Built to study with, then opened to others. |
-| 🎼 | **[Lyra](https://github.com/morpheus-rx/Lyra)** | My own build of an open-source Zelda: Ocarina of Time recompilation. Runs from your own game dump. GPL, original team credited. |
-| 🌙 | **[Morpheus](https://github.com/morpheus-rx/Morpheus)** | A private iOS build of an open-source streaming app, with my own name, icon and launch animation. |
-| 🏛️ | **Pantheon** | This is my portfolio site: one home for everything above. |
-
-### 🔧 Technologies & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/HTML5-1f2937?style=flat-square&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-1f2937?style=flat-square&logo=css3&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/Cloudflare-1f2937?style=flat-square&logo=cloudflare&logoColor=F38020" />
-  <img src="https://img.shields.io/badge/Supabase-1f2937?style=flat-square&logo=supabase&logoColor=3FCF8E" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-1f2937?style=flat-square&logo=githubactions&logoColor=2088FF" />
-  <img src="https://img.shields.io/badge/Git-1f2937?style=flat-square&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/iOS-1f2937?style=flat-square&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-1f2937?style=flat-square&logo=visualstudiocode&logoColor=007ACC" />
+<p align="center">
+  <img src="assets/morpheus-header.png" alt="Morpheus — doctor & builder, crafting with code" width="100%" />
 </p>
 
-### 🌐 Find me
+```text
+$ git log --oneline --projects
+* Lyra       a native Ocarina of Time port, running on Windows & Linux -> github.com/morpheus-rx/Lyra
+* Morpheus   my own build of an open-source streaming app for iOS      -> github.com/morpheus-rx/Morpheus
+* Pantheon   my corner of the web                                      -> pantheon-works.pages.dev
+```
 
-<p>
-  <a href="https://www.reddit.com/user/7AmOoCh"><img src="https://img.shields.io/badge/Reddit-u%2F7AmOoCh-1f2937?style=flat-square&logo=reddit&logoColor=FF4500" /></a>
-  <a href="https://apolloprep.app"><img src="https://img.shields.io/badge/apolloprep.app-1f2937?style=flat-square&logo=googlechrome&logoColor=C9A45C" /></a>
+<p align="center">
+  <img src="assets/toolbox-grid.png" alt="Toolbox" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=morpheus-rx&show_icons=true&hide_border=true&bg_color=0d1117&title_color=5bcdeb&icon_color=5bcdeb&text_color=c9d1d9" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=morpheus-rx&layout=compact&hide_border=true&bg_color=0d1117&title_color=5bcdeb&text_color=c9d1d9" height="165" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=morpheus-rx&hide_border=true&background=0d1117&ring=5bcdeb&fire=5bcdeb&currStreakLabel=5bcdeb&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/5bcdeb/morpheus-rx" alt="Contributions, last 12 months" width="100%" />
 </p>
 
 ---
